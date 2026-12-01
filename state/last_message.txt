@@ -1,8 +1,8 @@
-✅ <b>No trades today — 2026-11-28</b>
+✅ <b>No trades today — 2026-12-01</b>
 
 <b>Portfolio:</b>
-  KLR.L (UK)  24 sh  £661.92  -10.9%  117d  rank #7
-  EZJ.L (UK)  126 sh  £870.66  +0.4%  47d  rank #1
-  ITRK.L (UK)  13 sh  £767.00  -1.4%  40d  rank #5
+  KLR.L (UK)  24 sh  £663.84  -10.6%  120d  rank #8
+  EZJ.L (UK)  126 sh  £869.40  +0.3%  50d  rank #3
+  ITRK.L (UK)  13 sh  £767.00  -1.4%  43d  rank #12
 
-<b>Equity £3,947.07</b> (-21.1% vs £5,000.00) · cash £1,647.49
+<b>Equity £3,947.73</b> (-21.0% vs £5,000.00) · cash £1,647.49

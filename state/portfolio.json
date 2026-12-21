@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "cash_gbp": 1647.49,
+ "cash_gbp": 100.57,
  "positions": [
   {
    "ticker": "KLR.L",
@@ -28,9 +28,27 @@
    "entry_price_gbp": 59.1,
    "entry_cost_gbp": 9.75225,
    "entry_value_gbp": 768.3
+  },
+  {
+   "ticker": "BME.L",
+   "market": "UK",
+   "shares": 224,
+   "entry_date": "2026-12-21",
+   "entry_price_gbp": 3.42,
+   "entry_cost_gbp": 9.7356,
+   "entry_value_gbp": 766.08
+  },
+  {
+   "ticker": "SAGA.L",
+   "market": "UK",
+   "shares": 81,
+   "entry_date": "2026-12-21",
+   "entry_price_gbp": 9.4,
+   "entry_cost_gbp": 9.7005,
+   "entry_value_gbp": 761.4
   }
  ],
- "last_run": "2026-12-18",
+ "last_run": "2026-12-21",
  "trade_log": [
   {
    "date": "2026-07-13",
@@ -281,6 +299,26 @@
    "value_gbp": 740.48,
    "cost_gbp": 5.84,
    "reason": "trend break: close 5.79 < 98% of 200dma 5.94"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "BUY",
+   "ticker": "BME.L",
+   "shares": 224,
+   "price_gbp": 3.42,
+   "value_gbp": 766.08,
+   "cost_gbp": 9.74,
+   "reason": "entered top 8 (rank 1)"
+  },
+  {
+   "date": "2026-12-21",
+   "side": "BUY",
+   "ticker": "SAGA.L",
+   "shares": 81,
+   "price_gbp": 9.4,
+   "value_gbp": 761.4,
+   "cost_gbp": 9.7,
+   "reason": "entered top 8 (rank 3)"
   }
  ]
 }

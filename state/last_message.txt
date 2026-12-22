@@ -1,20 +1,10 @@
-📈 <b>TRADES TO MAKE — 2026-12-21</b>
+✅ <b>No trades today — 2026-12-22</b>
 
-🟢 BUY  <b>BME.L</b> (UK) — 224 shares ≈ £766.08
-     @ ~£3.42/sh · est. costs £9.74
-     <i>entered top 8 (rank 1)</i>
-🟢 BUY  <b>SAGA.L</b> (UK) — 81 shares ≈ £761.40
-     @ ~£9.40/sh · est. costs £9.70
-     <i>entered top 8 (rank 3)</i>
+<b>Portfolio:</b>
+  KLR.L (UK)  24 sh  £688.32  -7.3%  141d  rank #23
+  EZJ.L (UK)  126 sh  £876.96  +1.1%  71d  rank #3
+  ITRK.L (UK)  13 sh  £769.60  -1.1%  64d  rank #22
+  BME.L (UK)  224 sh  £766.98  -1.2%  1d  rank #1
+  SAGA.L (UK)  81 sh  £755.73  -2.0%  1d  rank #2
 
-Execute manually on Interactive Investor at next opportunity.
-If you don't execute (or fill differs a lot), edit state/portfolio.json.
-
-<b>Portfolio after booking:</b>
-  KLR.L (UK)  24 sh  £690.24  -7.0%  140d  rank #22
-  EZJ.L (UK)  126 sh  £876.96  +1.1%  70d  rank #2
-  ITRK.L (UK)  13 sh  £771.55  -0.8%  63d  rank #25
-  BME.L (UK)  224 sh  £766.08  -1.3%  0d  rank #1
-  SAGA.L (UK)  81 sh  £761.40  -1.3%  0d  rank #3
-
-<b>Equity £3,966.80</b> (-20.7% vs £5,000.00) · cash £100.57
+<b>Equity £3,958.16</b> (-20.8% vs £5,000.00) · cash £100.57
